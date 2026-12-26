@@ -1,0 +1,9 @@
+@font-face{font-family:Figtree;src:url(figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+@font-face{font-family:Gabarito;src:url(gabarito.woff2) format("woff2");font-weight:400 900;font-display:swap}
+#note{display:none}
+header{padding-top:calc(12px + env(safe-area-inset-top,0px))}
+footer{background:var(--field);padding:28px max(4vw,16px) calc(28px + env(safe-area-inset-bottom,0px))}footer .wrap{display:grid;gap:12px}footer button:not(.go){background:var(--bg)}
+#inst{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;padding:14px max(4vw,16px);background:var(--field)}#inst p{flex:1 1 220px}
+#box{padding-bottom:env(safe-area-inset-bottom,0px)}#toast{bottom:calc(20px + env(safe-area-inset-bottom,0px))}
+@media(max-width:760px){dialog{height:calc(100% - env(safe-area-inset-top,0px))}}
+button{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
